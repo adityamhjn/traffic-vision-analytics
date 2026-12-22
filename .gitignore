@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+outputs/
+*.mp4
+*.avi
+*.mov
+*.pt
+*.pth
+*.onnx
+.env
